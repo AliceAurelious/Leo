@@ -1,8 +1,12 @@
 # TODO
 - check for if slogan already exists
+    - check for matches upper and lower case
 - script to manage database easier
+    - make a gui
     - make it show all mean and nice slogans
     - make them pickable
     - make them removable
     - add feature to add slogans
     - feature to read slogans from a file into it
+- bad word filter for !addnice and !addmean
+- check if the list of mean or nice slogans is empty because it would probably break otherwise

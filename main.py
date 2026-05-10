@@ -105,4 +105,67 @@ async def addmean(ctx, *, text):
         else:
             await ctx.send(f"{ctx.author.mention}This is NOT a valid slogan it doesn't include XXX")
 
+#TODO this is supposed to be a custom help command but it doesn't work yet :(
+bot.remove_command('help')
+@bot.command()
+async def help(ctx):
+    print(ctx)
+    print("help requested")
+    embed = discord.Embed(
+        title = "Help",
+        description= str(f"List all the great features of {bot.user.name}"), 
+        colour=discord.Color.blue(), 
+        type = "rich" 
+    )
+    print("embed created")
+    embed.add_field(
+        name = "Available Commands",
+        value = "",
+        inline = False
+    )
+    embed.add_field(
+        name = "Command",
+        value = (
+            " !help \n"
+            " !addmean \n "
+            " !addnice \n"
+        ),
+        inline = True
+    )
+    embed.add_field(
+        name = "Description",
+        value = (
+            " shows this beautifull message \n"
+            " adds a mean slogan (don't forget the XXX) \n"
+            " adds a nice slogan (don't forget the XXX) \n"
+        ),
+        inline = True
+    )
+    embed.add_field(
+        name = "Other Features",
+        value = "",
+        inline = False
+    )
+    embed.add_field(
+        name = "Thing",
+        value = (
+            f" @{bot.user.name} -- \n"
+            f" @{bot.user.name} ++ \n"
+        ),
+        inline = True
+    )
+    embed.add_field(
+        name = "what it does",
+        value = (
+            " I will write something mean about myself \n"
+            " I will write something nice about myself \n" 
+        ),
+        inline = True
+    )
+
+    embed.set_footer(text = "presented by ZAIA")
+
+    await ctx.send(embed=embed)
+    print("help message sent")
+
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)

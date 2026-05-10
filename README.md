@@ -39,6 +39,7 @@ pip install -r ./requirements.txt
 ```
 You also need to create a .env file where you add the discord token to.
 You will also need to to a bunch of stuff in the Discord Developer-Portal and Create an Application There
+The bot also needs a place where it can run and do its thing.
 
 ## DB Manager
 
